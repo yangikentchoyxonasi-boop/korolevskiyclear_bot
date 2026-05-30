@@ -22,8 +22,8 @@ import os
 
 # ===================== SOZLAMALAR =====================
 
-BOT_TOKEN = "BU_YERGA_BOT_TOKENINGIZNI_KIRITING"   # @BotFather dan olingan token
-OWNER_ID   = 123456789                              # Sizning Telegram ID ingiz (raqam)
+BOT_TOKEN = "8993266534:AAG4MpixoDbma1iK91_W5W-QiUDyEoZIk9E"   # @BotFather dan olingan token
+OWNER_ID   = 7821775466                             # Sizning Telegram ID ingiz (raqam)
 
 # Reklama so'zlari (katta-kichik harfdan mustaqil)
 SPAM_KEYWORDS = [
